@@ -6,7 +6,7 @@ import { Briefcase, Download, Mail, Send } from '@lucide/astro';
 import { siGithub, siWhatsapp } from 'simple-icons';
 import SectionHeader from './SectionHeader.astro';
 import SimpleIcon from './SimpleIcon.astro';
-import { datos } from '../data/perfil';
+import { datos, mostrarCv } from '../data/perfil';
 import { withBase } from '../lib/url';
 
 const endpoint = (import.meta.env.PUBLIC_CONTACT_ENDPOINT ?? '').trim();
@@ -67,19 +67,23 @@ const error = 'font-label text-body-sm text-red-300 hidden';
             </li>
           ))
         }
-        <li>
-          <a
-            href={withBase(datos.cv)}
-            download
-            class="fx-card fx-tilt h-full min-h-24 bg-linear-to-br from-primary/25 to-surface border border-accent/40 rounded-lg p-lg flex items-center gap-md hover:border-accent transition-colors duration-200"
-          >
-            <Download class="w-6 h-6 shrink-0 text-accent" aria-hidden="true" />
-            <span class="min-w-0">
-              <span class="font-label text-title-md text-on-surface block">Descargar CV</span>
-              <span class="font-mono text-mono-sm text-accent">PDF</span>
-            </span>
-          </a>
-        </li>
+        {
+          mostrarCv && (
+            <li>
+              <a
+                href={withBase(datos.cv)}
+                download
+                class="fx-card fx-tilt h-full min-h-24 bg-linear-to-br from-primary/25 to-surface border border-accent/40 rounded-lg p-lg flex items-center gap-md hover:border-accent transition-colors duration-200"
+              >
+                <Download class="w-6 h-6 shrink-0 text-accent" aria-hidden="true" />
+                <span class="min-w-0">
+                  <span class="font-label text-title-md text-on-surface block">Descargar CV</span>
+                  <span class="font-mono text-mono-sm text-accent">PDF</span>
+                </span>
+              </a>
+            </li>
+          )
+        }
       </ul>
 
       <!-- Formulario -->

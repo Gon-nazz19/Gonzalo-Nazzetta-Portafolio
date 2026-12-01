@@ -3,7 +3,7 @@ import { ArrowDown, Compass, Download, MapPin } from '@lucide/astro';
 import { Image } from 'astro:assets';
 import HeroChart from './HeroChart.astro';
 import foto from '../assets/gonzalo-nazzetta.webp';
-import { datos } from '../data/perfil';
+import { datos, mostrarCv } from '../data/perfil';
 import { withBase } from '../lib/url';
 ---
 
@@ -54,15 +54,19 @@ import { withBase } from '../lib/url';
           Ver proyectos
           <ArrowDown class="w-4 h-4" aria-hidden="true" />
         </a>
-        <a
-          href={withBase(datos.cv)}
-          download
-          class="inline-flex items-center justify-center gap-sm px-lg py-md rounded bg-surface border border-accent/30 text-on-surface font-label text-label-lg hover:border-accent hover:bg-surface-elevated transition-colors duration-200 whitespace-nowrap"
-        >
-          <Download class="w-4 h-4 text-accent" aria-hidden="true" />
-          Descargar CV
-          <span class="sr-only">(PDF)</span>
-        </a>
+        {
+          mostrarCv && (
+            <a
+              href={withBase(datos.cv)}
+              download
+              class="inline-flex items-center justify-center gap-sm px-lg py-md rounded bg-surface border border-accent/30 text-on-surface font-label text-label-lg hover:border-accent hover:bg-surface-elevated transition-colors duration-200 whitespace-nowrap"
+            >
+              <Download class="w-4 h-4 text-accent" aria-hidden="true" />
+              Descargar CV
+              <span class="sr-only">(PDF)</span>
+            </a>
+          )
+        }
       </div>
     </div>
   </div>

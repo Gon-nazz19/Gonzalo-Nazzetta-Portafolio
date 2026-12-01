@@ -16,6 +16,9 @@ export const datos = {
   cv: 'cv/CV_Gonzalo_Nazzetta.pdf',
 } as const;
 
+/** Muestra u oculta los botones "Descargar CV" (hero y contacto). */
+export const mostrarCv: boolean = false;
+
 export const sobreMi: string[] = [
   'Soy estudiante de 5.° año de Ingeniería en Sistemas de Información en la UTN Facultad Regional San Francisco y trabajo en datos y automatización de procesos.',
   'Desde 2026 trabajo en Estudio Rosso, donde desarrollé un portal web de gestión de clientes, automatizaciones con GitHub Actions y dashboards en Looker Studio. Antes desarrollé un pipeline de datos end-to-end para Metalúrgica Cesca con Python, n8n y Docker.',
