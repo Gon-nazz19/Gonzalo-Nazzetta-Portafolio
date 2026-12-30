@@ -31,7 +31,7 @@ export const kpis: Kpi[] = [
   { titulo: '1 paper publicado', detalle: 'RPIC 2025', icono: 'paper' },
   { titulo: 'Investigador Inicial', detalle: 'GISAI', icono: 'investigacion' },
   { titulo: 'Análisis de datos', detalle: 'DataStatLab', icono: 'analisis' },
-  { titulo: 'Scout', detalle: 'desde 2016', icono: 'scout' },
+  { titulo: 'Miembro Scout', detalle: 'desde 2016', icono: 'scout' },
 ];
 
 export type Experiencia = {
