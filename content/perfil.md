@@ -21,7 +21,7 @@ tanto, el elemento correspondiente no se muestra (no inventar datos).
 
 Soy estudiante de 5.° año de Ingeniería en Sistemas de Información en la UTN Facultad Regional San Francisco y trabajo en datos y automatización de procesos. Mi proyecto final, junto a la Municipalidad de San Francisco, es un sistema que detecta y georreferencia daños viales con visión por computadora (YOLOv8).
 
-Desde 2026 trabajo en Estudio Rosso, donde desarrollé un portal web de gestión de clientes, automatizaciones con GitHub Actions y dashboards en Looker Studio. Antes desarrollé un pipeline de datos end-to-end para Metalúrgica Cesca con Python, n8n y Docker.
+Entre mayo y noviembre de 2026 trabajé en Estudio Rosso, donde desarrollé un portal web de gestión de clientes, automatizaciones con GitHub Actions y dashboards en Looker Studio. Antes desarrollé un pipeline de datos end-to-end para Metalúrgica Cesca con Python, n8n y Docker.
 
 En DataStatLab trabajé en análisis de datos y modelos estadísticos aplicados a datos reales, además del diseño de encuestas de relevamiento y la presentación de sus resultados. Soy Investigador Inicial en GISAI y coautor de un paper sobre predicción de producción fotovoltaica presentado en RPIC 2025. También desarrollo con React y Node.js y diseño agentes de IA con la API de Anthropic.
 
@@ -34,12 +34,12 @@ En DataStatLab trabajé en análisis de datos y modelos estadísticos aplicados 
 ## Experiencia
 
 ### Desarrollador de Automatización y Soluciones de Datos — Estudio Rosso
-*May. 2026 – Actualidad* · etiqueta: `en producción`
+*May. 2026 – Nov. 2026* · etiqueta: `en producción`
 - Construí dashboards web y tableros en Google Looker Studio con KPIs del negocio, que permiten tomar decisiones de inversión informadas.
 - Diseñé flujos de datos con Excel y Google Sheets para la carga, organización, validación y seguimiento de la información operativa.
 - Automaticé procesos y tareas programadas mediante GitHub Actions, ahorrando 1 hora por día de trabajo manual.
 - Desarrollé e implementé en producción un portal web de gestión de clientes sobre PostgreSQL (Supabase), que gestiona 80 clientes, ahorra 8 horas semanales y facilita la comunicación del estado de cada cliente.
-- Realizo el monitoreo y mantenimiento del portal (Supabase, Render, Cloudflare), con auditorías de configuración y backups semanales.
+- Realicé el monitoreo y mantenimiento del portal (Supabase, Render, Cloudflare), con auditorías de configuración y backups semanales.
 
 ### Investigador Inicial (Categoría G) — GISAI, UTN San Francisco
 *2024 – Actualidad*
