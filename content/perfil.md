@@ -19,11 +19,11 @@ tanto, el elemento correspondiente no se muestra (no inventar datos).
 
 ## Sobre mí
 
-Soy estudiante de 5.° año de Ingeniería en Sistemas de Información en la UTN Facultad Regional San Francisco y trabajo en datos y automatización de procesos.
+Soy estudiante de 5.° año de Ingeniería en Sistemas de Información en la UTN Facultad Regional San Francisco y trabajo en datos y automatización de procesos. Mi proyecto final, junto a la Municipalidad de San Francisco, es un sistema que detecta y georreferencia daños viales con visión por computadora (YOLOv8).
 
 Desde 2026 trabajo en Estudio Rosso, donde desarrollé un portal web de gestión de clientes, automatizaciones con GitHub Actions y dashboards en Looker Studio. Antes desarrollé un pipeline de datos end-to-end para Metalúrgica Cesca con Python, n8n y Docker.
 
-En DataStatLab trabajé en análisis de datos y modelos estadísticos aplicados a datos reales, además del diseño de encuestas de relevamiento y la presentación de sus resultados. Soy Investigador Inicial en GISAI y coautor de un paper sobre predicción de producción fotovoltaica presentado en RPIC 2025.
+En DataStatLab trabajé en análisis de datos y modelos estadísticos aplicados a datos reales, además del diseño de encuestas de relevamiento y la presentación de sus resultados. Soy Investigador Inicial en GISAI y coautor de un paper sobre predicción de producción fotovoltaica presentado en RPIC 2025. También desarrollo con React y Node.js y diseño agentes de IA con la API de Anthropic.
 
 **Indicadores (tarjetas tipo KPI):**
 - 1 paper publicado — RPIC 2025
