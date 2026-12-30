@@ -83,6 +83,12 @@ Portal web para la gestión y administración de clientes, con base de datos Pos
 **Tags:** Supabase, PostgreSQL, Render, Cloudflare, GitHub Actions
 **Links:** ninguno (proyecto privado de un cliente: no mostrar código ni capturas con datos reales)
 
+### Tablero Low Cost de Movimientos y Caja — Estudio Rosso
+*2026 · automatización para un cliente del estudio*
+Tablero de movimientos y caja de bajo costo: carga en Google Sheets con Apps Script, sincronización en Python con GitHub Actions hacia Supabase (PostgreSQL), estado de resultados y backups mensuales en Drive, y dashboard en Looker Studio.
+**Tags:** Google Sheets, Apps Script, Python, GitHub Actions, Supabase, PostgreSQL, Looker Studio
+**Links:** demo [COMPLETAR]
+
 ### Tablero de Datos de Huella de Carbono — Todo Láctea
 *2026 · DataStatLab, UTN San Francisco*
 Tablero de datos para medir la huella de carbono de la empresa Todo Láctea: diseño de encuestas, relevamiento y limpieza de datos, scripts para gráficos e informes de resultados.

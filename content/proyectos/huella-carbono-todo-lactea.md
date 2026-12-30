@@ -3,7 +3,7 @@ titulo: "Tablero de Datos de Huella de Carbono"
 contexto: "Todo Láctea · DataStatLab, UTN San Francisco"
 rol: "Analista de Datos"
 periodo: "2026"
-orden: 5
+orden: 6
 resumen: "Tablero de datos para medir la huella de carbono de la empresa Todo Láctea, desde el diseño de las encuestas y el relevamiento hasta los informes de resultados."
 repo: ""
 tags: ["Encuestas", "Limpieza de datos", "Visualización de datos", "Informes"]
