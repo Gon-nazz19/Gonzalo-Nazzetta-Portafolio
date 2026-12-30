@@ -141,6 +141,8 @@ Coautor y expositor. También presentado en el seminario interno Smart Grids and
 ## Formación
 
 - **Ingeniería en Sistemas de Información** — UTN Facultad Regional San Francisco (2022 – Actualidad)
-- **Bachiller en Economía** — Freyre, Córdoba (2016 – 2021)
+  - Orientación en análisis de datos, ciencia de datos e inteligencia artificial.
+  - Graduación estimada: agosto 2027 (proyecto final en curso).
+- **Bachiller en Economía** — Instituto Secundario, Freyre, Córdoba (2016 – 2021)
 - **The Data Science Course: Complete Data Science Bootcamp** — Udemy, 365 Careers (2026 – en curso)
 - **Idiomas:** Español nativo · Inglés intermedio (lectura de documentación técnica)

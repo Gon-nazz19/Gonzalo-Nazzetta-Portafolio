@@ -15,6 +15,11 @@ import { formacion, idiomas } from '../data/perfil';
             <GraduationCap class="w-6 h-6 text-accent" aria-hidden="true" />
             <h3 class="font-headline text-title-md text-on-surface text-balance">{f.titulo}</h3>
             <p class="font-body text-body-sm text-on-surface-muted">{f.institucion}</p>
+            {f.detalle && f.detalle.length > 0 && (
+              <ul class="lista-triangulo flex flex-col gap-xs font-body text-body-sm text-on-surface-muted">
+                {f.detalle.map((d) => <li>{d}</li>)}
+              </ul>
+            )}
             <p class="mt-auto pt-sm font-mono text-mono-sm text-accent">{f.periodo}</p>
           </li>
         ))

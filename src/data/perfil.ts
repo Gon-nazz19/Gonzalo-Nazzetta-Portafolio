@@ -94,15 +94,19 @@ export const publicacion = {
   url: '', // [COMPLETAR] link al paper; vacío = no se muestra el botón
 };
 
-export type Formacion = { titulo: string; institucion: string; periodo: string };
+export type Formacion = { titulo: string; institucion: string; periodo: string; detalle?: string[] };
 
 export const formacion: Formacion[] = [
   {
     titulo: 'Ingeniería en Sistemas de Información',
     institucion: 'UTN Facultad Regional San Francisco',
     periodo: '2022 – Actualidad',
+    detalle: [
+      'Orientación en análisis de datos, ciencia de datos e inteligencia artificial.',
+      'Graduación estimada: agosto 2027 (proyecto final en curso).',
+    ],
   },
-  { titulo: 'Bachiller en Economía', institucion: 'Freyre, Córdoba', periodo: '2016 – 2021' },
+  { titulo: 'Bachiller en Economía', institucion: 'Instituto Secundario, Freyre, Córdoba', periodo: '2016 – 2021' },
   {
     titulo: 'The Data Science Course: Complete Data Science Bootcamp',
     institucion: 'Udemy, 365 Careers',
