@@ -29,7 +29,7 @@ En DataStatLab trabajé en análisis de datos y modelos estadísticos aplicados 
 - 1 paper publicado — RPIC 2025
 - Investigador Inicial — GISAI
 - Análisis de datos — DataStatLab
-- Scout desde 2016
+- Miembro Scout desde 2016
 
 ## Experiencia
 
@@ -87,7 +87,7 @@ Portal web para la gestión y administración de clientes, con base de datos Pos
 *2026 · automatización para un cliente del estudio*
 Tablero de movimientos y caja de bajo costo: carga en Google Sheets con Apps Script, sincronización en Python con GitHub Actions hacia Supabase (PostgreSQL), estado de resultados y backups mensuales en Drive, y dashboard en Looker Studio.
 **Tags:** Google Sheets, Apps Script, Python, GitHub Actions, Supabase, PostgreSQL, Looker Studio
-**Links:** demo [COMPLETAR]
+**Links:** [Ver demo](https://datastudio.google.com/reporting/dd8ef9d0-ae79-4b36-b0ff-8fa2fb6aacb8/page/p_85hb1x5m7d)
 
 ### Tablero de Datos de Huella de Carbono — Todo Láctea
 *2026 · DataStatLab, UTN San Francisco*

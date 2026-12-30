@@ -15,8 +15,8 @@ imagenes:
   - src: "pagina-principal.jpg"
     alt: "Página principal del tablero con accesos a Movimientos (General, Ingresos, Egresos y Detalles) y a Caja (Resumen en Pesos, Resumen en Dólares y Comparativo de Caja)"
     caption: "Página principal del tablero: movimientos y caja"
-# Sugerido: { tipo: "demo", label: "Ver demo", url: ... }
-links: []
+links:
+  - { tipo: "demo", label: "Ver demo", url: "https://datastudio.google.com/reporting/dd8ef9d0-ae79-4b36-b0ff-8fa2fb6aacb8/page/p_85hb1x5m7d" }
 ---
 
 ## Solución implementada
