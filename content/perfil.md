@@ -83,6 +83,18 @@ Portal web para la gestión y administración de clientes, con base de datos Pos
 **Tags:** Supabase, PostgreSQL, Render, Cloudflare, GitHub Actions
 **Links:** ninguno (proyecto privado de un cliente: no mostrar código ni capturas con datos reales)
 
+### Tablero de Datos de Huella de Carbono — Todo Láctea
+*2026 · DataStatLab, UTN San Francisco*
+Tablero de datos para medir la huella de carbono de la empresa Todo Láctea: diseño de encuestas, relevamiento y limpieza de datos, scripts para gráficos e informes de resultados.
+**Tags:** Encuestas, limpieza de datos, visualización de datos, informes
+**Links:** ninguno
+
+### Números que Cuentan — Impacto Económico y Social de Eventos
+*2025 – 2026 · DataStatLab, UTN San Francisco · Municipalidad de San Francisco*
+Análisis de datos sobre el impacto económico y social de 8 eventos realizados en la ciudad de San Francisco, para la Municipalidad: diseño de encuestas, relevamiento y limpieza de datos, scripts para gráficos e informes de resultados.
+**Tags:** Encuestas, limpieza de datos, visualización de datos, informes
+**Links:** ninguno
+
 ### Automatización de Reportes en Excel
 *2024*
 Tablas dinámicas, gráficos y modelos de regresión logarítmica que se adaptan a entradas de datos variables, con actualización automática de rangos.
