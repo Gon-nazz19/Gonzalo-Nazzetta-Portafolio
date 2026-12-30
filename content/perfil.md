@@ -34,7 +34,7 @@ En DataStatLab trabajé en análisis de datos y modelos estadísticos aplicados 
 ## Experiencia
 
 ### Desarrollador de Automatización y Soluciones de Datos — Estudio Rosso
-*May. 2026 – Nov. 2026* · etiqueta: `en producción`
+*May. 2026 – Nov. 2026*
 - Construí dashboards web y tableros en Google Looker Studio con KPIs del negocio, que permiten tomar decisiones de inversión informadas.
 - Diseñé flujos de datos con Excel y Google Sheets para la carga, organización, validación y seguimiento de la información operativa.
 - Automaticé procesos y tareas programadas mediante GitHub Actions, ahorrando 1 hora por día de trabajo manual.
@@ -87,7 +87,7 @@ Portal web para la gestión y administración de clientes, con base de datos Pos
 *2026 · automatización para un cliente del estudio*
 Tablero de movimientos y caja de bajo costo: carga en Google Sheets con Apps Script, sincronización en Python con GitHub Actions hacia Supabase (PostgreSQL), estado de resultados y backups mensuales en Drive, y dashboard en Looker Studio.
 **Tags:** Google Sheets, Apps Script, Python, GitHub Actions, Supabase, PostgreSQL, Looker Studio
-**Links:** [Ver demo](https://datastudio.google.com/reporting/dd8ef9d0-ae79-4b36-b0ff-8fa2fb6aacb8/page/p_85hb1x5m7d)
+**Links:** [Ver demo (datos de prueba)](https://datastudio.google.com/reporting/dd8ef9d0-ae79-4b36-b0ff-8fa2fb6aacb8/page/p_85hb1x5m7d)
 
 ### Tablero de Datos de Huella de Carbono — Todo Láctea
 *2026 · DataStatLab, UTN San Francisco*

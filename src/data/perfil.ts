@@ -47,7 +47,6 @@ export const experiencia: Experiencia[] = [
     puesto: 'Desarrollador de Automatización y Soluciones de Datos',
     organizacion: 'Estudio Rosso',
     periodo: 'May. 2026 – Nov. 2026',
-    estado: 'en producción',
     items: [
       'Construí dashboards web y tableros en Google Looker Studio con KPIs del negocio, que permiten tomar decisiones de inversión informadas.',
       'Diseñé flujos de datos con Excel y Google Sheets para la carga, organización, validación y seguimiento de la información operativa.',
