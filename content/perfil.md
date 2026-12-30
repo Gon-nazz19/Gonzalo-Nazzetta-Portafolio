@@ -108,15 +108,15 @@ Se muestran como chips agrupados por categoría, con un contador por categoría
 de logos destacados.
 
 - **Lenguajes:** Python ★, SQL ★, Java, JavaScript, TypeScript, HTML, CSS, Bash
-- **Datos y análisis:** pandas ★, NumPy ★, análisis exploratorio de datos, estadística, series de tiempo (SARIMA, Holt-Winters, LSTM), K-Means
-- **BI y visualización:** Looker Studio ★, Power BI ★, Excel avanzado, Google Sheets ★
+- **Datos y análisis:** pandas ★, NumPy ★, análisis exploratorio de datos, estadística, series de tiempo (SARIMA, Holt-Winters, LSTM), K-Means, regresión logarítmica
+- **BI y visualización:** Looker Studio ★, Power BI ★, Excel avanzado, Google Sheets ★, dashboards web
 - **Bases de datos:** PostgreSQL ★, MySQL ★, Supabase ★, MongoDB, SQLite, Cloudflare D1, PostGIS
-- **Automatización y DevOps:** n8n ★, GitHub Actions ★, Docker ★, Jenkins, Celery, Redis
+- **Automatización y DevOps:** n8n ★, GitHub Actions ★, Docker ★, Jenkins, Celery, Redis, Google Drive API
 - **Frameworks:** React, Next.js, Node.js, Express.js, NestJS, Django REST Framework, FastAPI, Tailwind CSS, Material-UI, Leaflet.js
-- **Cloud:** Google Cloud, Cloudflare Workers, Wrangler CLI, Render
+- **Cloud:** Google Cloud, Cloudflare Workers, Wrangler CLI, Render, Vercel
 - **Control de versiones:** Git, GitHub, GitLab
 - **Herramientas:** VS Code, IntelliJ IDEA, Jira, Postman, pgAdmin
-- **IA y visión por computadora:** Machine Learning, Visión por Computadora, YOLOv8, PyTorch, OpenCV, DeepSort, RAG, Embeddings semánticos, MCP (Model Context Protocol), Cloudflare Workers AI, Gemini API, API de Anthropic (Claude)
+- **IA y visión por computadora:** Machine Learning, Visión por Computadora, YOLOv8, PyTorch, OpenCV, DeepSort, RAG, Embeddings semánticos, MCP (Model Context Protocol), Cloudflare Workers AI, Gemini API, API de Anthropic (Claude), diseño de agentes de IA, prompt engineering
 
 ## Metodologías y conceptos
 

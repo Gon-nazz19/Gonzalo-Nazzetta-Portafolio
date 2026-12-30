@@ -21,11 +21,11 @@ export const categorias: Categoria[] = [
   { nombre: 'Lenguajes', items: ['Python', 'SQL', 'Java', 'JavaScript', 'TypeScript', 'HTML', 'CSS', 'Bash'] },
   {
     nombre: 'Datos y análisis',
-    items: ['pandas', 'NumPy', 'Análisis exploratorio de datos', 'Estadística', 'Series de tiempo (SARIMA, Holt-Winters, LSTM)', 'K-Means'],
+    items: ['pandas', 'NumPy', 'Análisis exploratorio de datos', 'Estadística', 'Series de tiempo (SARIMA, Holt-Winters, LSTM)', 'K-Means', 'Regresión logarítmica'],
   },
-  { nombre: 'BI y visualización', items: ['Looker Studio', 'Power BI', 'Excel avanzado', 'Google Sheets'] },
+  { nombre: 'BI y visualización', items: ['Looker Studio', 'Power BI', 'Excel avanzado', 'Google Sheets', 'Dashboards web'] },
   { nombre: 'Bases de datos', items: ['PostgreSQL', 'MySQL', 'Supabase', 'MongoDB', 'SQLite', 'Cloudflare D1', 'PostGIS'] },
-  { nombre: 'Automatización y DevOps', items: ['n8n', 'GitHub Actions', 'Docker', 'Jenkins', 'Celery', 'Redis'] },
+  { nombre: 'Automatización y DevOps', items: ['n8n', 'GitHub Actions', 'Docker', 'Jenkins', 'Celery', 'Redis', 'Google Drive API'] },
   {
     nombre: 'Frameworks',
     items: ['React', 'Next.js', 'Node.js', 'Express.js', 'NestJS', 'Django REST Framework', 'FastAPI', 'Tailwind CSS', 'Material-UI', 'Leaflet.js'],
@@ -48,6 +48,8 @@ export const categorias: Categoria[] = [
       'Cloudflare Workers AI',
       'Gemini API',
       'API de Anthropic (Claude)',
+      'Diseño de agentes de IA',
+      'Prompt engineering',
     ],
   },
 ];
