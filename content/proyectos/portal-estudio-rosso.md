@@ -29,4 +29,4 @@ links:
 
 ## Impacto
 
-El estudio trabaja con un portal en producción y con tableros de seguimiento, y se redujo el trabajo manual repetitivo gracias a las automatizaciones.
+El portal gestiona 80 clientes en producción, ahorra 8 horas semanales y facilita la comunicación del estado de cada cliente. Las automatizaciones con GitHub Actions ahorran 1 hora por día de trabajo manual, y los tableros con KPIs del negocio permiten tomar decisiones de inversión informadas.

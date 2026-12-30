@@ -49,10 +49,10 @@ export const experiencia: Experiencia[] = [
     periodo: 'May. 2026 – Actualidad',
     estado: 'en producción',
     items: [
-      'Construí dashboards web y tableros en Google Looker Studio con KPIs para el seguimiento de la gestión.',
+      'Construí dashboards web y tableros en Google Looker Studio con KPIs del negocio, que permiten tomar decisiones de inversión informadas.',
       'Diseñé flujos de datos con Excel y Google Sheets para la carga, organización, validación y seguimiento de la información operativa.',
-      'Automaticé procesos y tareas programadas mediante GitHub Actions, reduciendo trabajo manual repetitivo.',
-      'Desarrollé e implementé en producción un portal web de gestión de clientes sobre PostgreSQL (Supabase).',
+      'Automaticé procesos y tareas programadas mediante GitHub Actions, ahorrando 1 hora por día de trabajo manual.',
+      'Desarrollé e implementé en producción un portal web de gestión de clientes sobre PostgreSQL (Supabase), que gestiona 80 clientes, ahorra 8 horas semanales y facilita la comunicación del estado de cada cliente.',
       'Realizo el monitoreo y mantenimiento del portal (Supabase, Render, Cloudflare), con auditorías de configuración y backups semanales.',
     ],
   },
@@ -61,7 +61,7 @@ export const experiencia: Experiencia[] = [
     organizacion: 'GISAI, UTN San Francisco',
     periodo: '2024 – Actualidad',
     items: [
-      'Investigación aplicada en inteligencia artificial y análisis de datos.',
+      'Grupo de Investigación en Inteligencia Artificial: investigación aplicada en inteligencia artificial y análisis de datos, con orientación en Ciencias de la Ingeniería y Tecnologías.',
       'Coautor y expositor del paper sobre predicción de producción fotovoltaica (RPIC 2025).',
     ],
   },
@@ -70,7 +70,7 @@ export const experiencia: Experiencia[] = [
     organizacion: 'DataStatLab, UTN San Francisco',
     periodo: '2024 – 2026',
     items: [
-      'Desarrollo de modelos estadísticos y de machine learning aplicados a datos reales.',
+      'Laboratorio interdisciplinario: desarrollo de modelos estadísticos y de machine learning aplicados a datos reales.',
       'Diseño e implementación de encuestas para relevamiento de datos, gestionando la recolección, estructuración y presentación de resultados.',
     ],
   },
@@ -78,8 +78,8 @@ export const experiencia: Experiencia[] = [
     puesto: 'Docencia',
     organizacion: 'UTN San Francisco',
     items: [
-      'Disertante en Cursos para la SECU (2025): diseño y dictado de cursos de sistemas e informática para estudiantes secundarios.',
-      'Tutor de Álgebra y Geometría Analítica (2024).',
+      'Disertante en Cursos para la SECU (2025): diseño y dictado de cursos de sistemas e informática para estudiantes secundarios, desde el Laboratorio de Ingeniería en Sistemas.',
+      'Tutor de Álgebra y Geometría Analítica (2024): acompañamiento a estudiantes en álgebra lineal, geometría vectorial y resolución de sistemas de ecuaciones.',
     ],
   },
 ];
